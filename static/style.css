@@ -1,0 +1,13 @@
+body { margin: 0; font-family: Georgia, serif; background: #fbf7ef; color: #2f3b32; }
+nav { background: #2f5d46; padding: 18px; text-align: center; }
+nav h2 { color: white; margin: 0 0 14px; }
+nav a { color: #2f5d46; background: #f3d9a4; padding: 7px 18px; margin: 4px;
+        border-radius: 20px; text-decoration: none; display: inline-block; }
+.page { width: 75%; margin: 30px auto; background: white; padding: 30px 40px;
+        border-top: 6px solid #d9775b; border-radius: 8px; }
+h1, h3 { color: #2f5d46; }
+li { margin: 8px 0; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #d9775b; color: white; }
+th, td { border: 1px solid #e4d8c4; padding: 12px; text-align: left; }
+footer { text-align: center; padding: 16px; color: #777; }

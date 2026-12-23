@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block content %}
+    <h1>Membership Plans</h1>
+    <table>
+        <tr><th>Plan</th><th>Monthly Fee</th><th>Includes</th></tr>
+        {% for name, fee, detail in plans %}
+        <tr><td>{{ name }}</td><td>Rs. {{ fee }}</td><td>{{ detail }}</td></tr>
+        {% endfor %}
+    </table>
+    <h3>Services</h3>
+    <p>Personal training, group classes, diet advice and progress tracking.</p>
+{% endblock %}
